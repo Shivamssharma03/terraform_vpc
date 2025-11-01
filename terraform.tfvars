@@ -1,0 +1,7 @@
+region = "us-east-1"
+cidr = "10.0.0.0/16"
+key_name = "terraform-shivam"
+public_key_path = "~/.ssh/id_rsa.pub"
+ami = "ami-0360c520857e3138f"
+instance_type = "t2.micro"
+private_key_path = "~/.ssh/id_rsa"
